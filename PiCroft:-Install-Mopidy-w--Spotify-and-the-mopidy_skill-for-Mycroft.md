@@ -81,3 +81,5 @@ and reboot
 ```
 sudo reboot
 ```
+
+You should now be able to access the mopidy skill.  Say ```play hello nasty on spotify```.  If you installed rompr, you should be able to access it at (substitute your raspberry pi IP): http://192.168.0.100/rompr
